@@ -1,0 +1,5 @@
+1. Go to final-proj -> Bengaluru-Ambulance-Project
+2. Right click -> Open in Terminal
+3. Type "venv\Scripts\activate"
+4. Type "cd Bengaluru-Ambulance"
+5. python app.py
