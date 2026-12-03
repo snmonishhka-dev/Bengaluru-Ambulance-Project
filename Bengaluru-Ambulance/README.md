@@ -1,6 +1,6 @@
 # Bengaluru Ambulance Desk
 
-A simplified classroom adaptation of the uploaded SwiftAid Ambulance Tracking System (MIT license; copyright 2024 Lusan Sapkota). Original license retained. Reworked Flask/SQLite request, dispatch, distance search and tracking flows; original visual assets, email, Google Maps key requirement, PDF reports, admin account management and speed/ETA estimation removed.
+A classroom adaptation of the SwiftAid Ambulance Tracking System (MIT license; copyright 2024 Lusan Sapkota), with the original license retained. Features reworked Flask/SQLite request, dispatch, distance search, and tracking flows, omitting external visual assets, email notifications, Google Maps API keys, PDF reports, admin account management, and speed/ETA estimation.
 
 ## Run locally
 Install Python 3.10+ and open a terminal in this folder:
