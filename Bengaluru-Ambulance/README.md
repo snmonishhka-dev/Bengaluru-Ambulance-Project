@@ -35,8 +35,12 @@ This is a single-patient-account classroom prototype, not a production or emerge
 ## Hospital request alert
 Open the hospital dashboard and click Enable alert sound (a test beep plays). Keep the page open. It checks for newly inserted requests every three seconds using `/new_requests?after=ID`. New bookings cause a short double beep and a visible notice with the latest request ID/type. Click Refresh requests to load the new cards; this avoids interrupting unfinished driver assignments. Enable sound again after a page reload if needed. Existing requests do not trigger a beep on page load. Browser audio permissions, muted tabs and background throttling can affect alerts; this is not a guaranteed emergency notification service.
 
-Co-authored-by: awasthirupesh41-web <357440649+awasthirupesh41-web@github.com>
-Co-authored-by: ritishacse26-hue <364067076+ritishacse26-hue@github.com>
-Co-authored-by: ruchithacse26 <364636449+ruchithacse26@github.com>
+## Team Members
+
+* **Monishka** (`@snmonishhka-dev`) – Team Lead & Backend
+* **Rupesh Awasthi** (`@awasthirupesh41-web`) – Frontend
+* **Ritisha** (`@ritishacse26-hue`) – Database & Testing
+* **Ruchitha** (`@ruchithacse26`) – UI/UX & Documentation
+
 
 
